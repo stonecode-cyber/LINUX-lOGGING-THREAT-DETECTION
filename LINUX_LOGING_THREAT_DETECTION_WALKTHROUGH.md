@@ -1,7 +1,5 @@
 **### LINUX LOGGING**
 
-**### LINUX LOGGING**
-
  Linux distributions include the likes Debian, Ubuntu, CentOS, or RHEL. U nlike window thta require specialtools like event veiwerr to log events, Linux log events in plain text file and store those evnt in the  /var/log folder.
 
 For the sake of thise projcet i will using the vm and log  attached to TRYHACKME room for this project.
